@@ -1,0 +1,23 @@
+{
+  "userList": [
+    {
+      "id": "1",
+      "name": "张三",
+      "phone": "13800138000",
+      "role": "管理员",
+      "status": "启用"
+    },
+    {
+      "id": "2",
+      "name": "李四",
+      "phone": "13900139000",
+      "role": "普通用户",
+      "status": "禁用"
+    },
+    {
+      "name": "里点",
+      "id": "bUDod9jTjE0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
